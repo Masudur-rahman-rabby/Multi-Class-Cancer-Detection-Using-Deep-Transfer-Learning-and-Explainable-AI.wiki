@@ -1,7 +1,7 @@
 <html>
 <body>
 <!--StartFragment--><hr data-start="364" data-end="367">
-<h1 data-start="369" data-end="438">Multi-Cancer Detection and Classification using Deep Learning</h1>
+<h1 data-start="369" data-end="438">Multi Class Cancer Detection Using Deep Transfer Learning and Explainable AI</h1>
 <h2 data-start="440" data-end="454">1. Overview</h2>
 <p data-start="456" data-end="784">This project presents a <strong data-start="480" data-end="556">deep learning–based framework for automated multi-class cancer detection</strong> using medical imaging data. The system is designed to classify images into <strong data-start="632" data-end="678">Blood Cancer, Lung Cancer, and Skin Cancer</strong> categories with high accuracy while maintaining <strong data-start="727" data-end="783">interpretability, robustness, and clinical relevance</strong>.</p>
 <p data-start="786" data-end="1073">The research integrates <strong data-start="810" data-end="831">transfer learning</strong>, <strong data-start="833" data-end="858">two-stage fine-tuning</strong>, <strong data-start="860" data-end="891">advanced evaluation metrics</strong>, and <strong data-start="897" data-end="926">explainable AI (Grad-CAM)</strong> to ensure both performance and trustworthiness. A comparative analysis with ResNet50 further validates the effectiveness of the proposed approach.</p>
